@@ -1,0 +1,14 @@
+{
+  "mode": "test",
+  "plans": {
+    "basic_weekly": "plan_UFZ7W5Hyb4ztwF",
+    "basic_monthly": "plan_UFZDDdIchnetYX",
+    "basic_yearly": "plan_UFZGPllmrLjIfy",
+    "standard_weekly": "plan_UFZIyEhcEF23rb",
+    "standard_monthly": "plan_UFZKkLA2zGfYCI",
+    "standard_yearly": "plan_UFZM8kqS4OKmhQ",
+    "premium_weekly": "plan_UFZNVAc2ifdHwh",
+    "premium_monthly": "plan_UFZOc0I8vBDiJi",
+    "premium_yearly": "plan_UFZQwZ1R8j5r5Q"
+  }
+}

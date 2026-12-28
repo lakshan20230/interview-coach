@@ -1,0 +1,50 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: practice_questions
+// Document ID: auto-generated or custom string ID
+// Read-only from the Android client (answers and history stay local).
+// Fields:
+//   - role: string (required) - e.g. "Software Engineer", "Data Analyst",
+//           "Product Manager", or "General"
+//   - level: string (required) - e.g. "Beginner", "Intermediate", "Advanced"
+//   - type: string (required) - e.g. "Technical" or "Behavioral"
+//   - text: string (required) - the interview question prompt
+//   - tip: string (optional) - guidance shown with the question
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Default deny all access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Read-only question bank for signed-in users.
+    // Client writes are denied; manage documents via Firebase Console
+    // or a trusted server/Admin SDK.
+    match /practice_questions/{questionId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "billing-functions",
+    "codebase": "coach-billing",
+    "runtime": "nodejs22"
+  }
+}

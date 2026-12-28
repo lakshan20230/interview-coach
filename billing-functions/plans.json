@@ -1,0 +1,37 @@
+{
+  "periods": ["weekly", "monthly", "yearly"],
+  "tiers": {
+    "free": {
+      "label": "Free",
+      "prices": [0, 0, 0],
+      "advancedStudy": true,
+      "customStudy": true,
+      "advancedAnalytics": true,
+      "limits": { "mock": 1, "voice": 0, "jd": 1, "ai": 0, "guide": 0, "followup": 0 }
+    },
+    "basic": {
+      "label": "Basic",
+      "prices": [49, 149, 1299],
+      "advancedStudy": true,
+      "customStudy": true,
+      "advancedAnalytics": true,
+      "limits": { "mock": 3, "voice": 3, "jd": 2, "ai": 3, "guide": 0, "followup": 0 }
+    },
+    "standard": {
+      "label": "Standard",
+      "prices": [99, 299, 2499],
+      "advancedStudy": true,
+      "customStudy": true,
+      "advancedAnalytics": true,
+      "limits": { "mock": 15, "voice": 12, "jd": 10, "ai": 15, "guide": 4, "followup": 12 }
+    },
+    "premium": {
+      "label": "Premium",
+      "prices": [199, 599, 4999],
+      "advancedStudy": true,
+      "customStudy": true,
+      "advancedAnalytics": true,
+      "limits": { "mock": 50, "voice": 40, "jd": 30, "ai": 40, "guide": 20, "followup": 40 }
+    }
+  }
+}
